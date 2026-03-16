@@ -78,7 +78,7 @@ export default function Hero() {
             <div className="relative rounded-2xl overflow-hidden shadow-2xl shadow-primary/50 aspect-[4/5] sm:aspect-square lg:aspect-[4/5] border border-white/10">
               <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent z-10" />
               <img
-                src="https://storage.googleapis.com/aistudio-user-content-us-west2/user-103742922355/1740687467652-9571b002-3647-4933-9097-909015091a1d.jpeg"
+                src="https://i.imgur.com/bfjUrpd.jpeg"
                 alt="Consultor financiero profesional en su escritorio"
                 className="w-full h-full object-cover object-center"
                 referrerPolicy="no-referrer"
